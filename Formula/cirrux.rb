@@ -1,27 +1,27 @@
 class Cirrux < Formula
   desc "CLI for Cirrux email"
   homepage "https://cirrux.co"
-  version "0.63.0"
+  version "0.63.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/cirrux-co/cli/releases/download/v0.63.0/cirrux-darwin-arm64.tar.gz"
-      sha256 "6ca0dd9f0857b681677bbbd9daf99ae77f6d9fa048b8f5522292169b0386f857"
+      url "https://github.com/cirrux-co/cli/releases/download/v0.63.1/cirrux-darwin-arm64.tar.gz"
+      sha256 "0b03f94198bafde48fa422ed55fed7a5edf281798650d0f524e3c48b79e62327"
     end
     on_intel do
-      url "https://github.com/cirrux-co/cli/releases/download/v0.63.0/cirrux-darwin-x64.tar.gz"
-      sha256 "1b5529b16ede34164bf3ddf8862ef312c7299aa169cfde14805339e1458205bc"
+      url "https://github.com/cirrux-co/cli/releases/download/v0.63.1/cirrux-darwin-x64.tar.gz"
+      sha256 "fdd7242a3138ff70047245ae3ca0914b3afd8cc1b18618688d3394c296be95c4"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/cirrux-co/cli/releases/download/v0.63.0/cirrux-linux-x64.tar.gz"
-      sha256 "3a08c2f7e4f8f269beb216914a13c6b843d50dea0018e0be6e414c9b435a241b"
+      url "https://github.com/cirrux-co/cli/releases/download/v0.63.1/cirrux-linux-x64.tar.gz"
+      sha256 "62eca38507f21246762e584e92d9ed8223d28b0193b7463a068ee92b1fa78436"
     end
     on_arm do
-      url "https://github.com/cirrux-co/cli/releases/download/v0.63.0/cirrux-linux-arm64.tar.gz"
-      sha256 "a1b4aab0ccab1573cab6dc2599fe6cf85fa565893e01e752e01ca85799f9ead6"
+      url "https://github.com/cirrux-co/cli/releases/download/v0.63.1/cirrux-linux-arm64.tar.gz"
+      sha256 "a1cbdb9b3e5dc75cadd03aa3c7965a2365ca509223b05f3a7aa2c56a06272df9"
     end
   end
 
